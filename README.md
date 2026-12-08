@@ -42,6 +42,8 @@ portfolio@2.0.0
 <img src="https://skillicons.dev/icons?i=bootstrap,css,html,js,react,tailwind,ts,astro,django,electron,nextjs,nodejs,python,mysql&perline=14" alt="Frontend, Frameworks & Backend" />
 <br />
 <img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,supabase,aws,azure,cloudflare,docker,bitbucket,figma,github,gitlab,notion,obsidian&perline=14" alt="Database, BaaS, Cloud & Tools" />
+<br />
+<img src="./assets/stack-extra.svg" alt="Claude Code, Codex, Opencode, Turso, ClickUp, Jira, Kanban, Scrum, Trello, Railway & n8n" />
 
 <br /><br />
 
