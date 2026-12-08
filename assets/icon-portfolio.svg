@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44" shape-rendering="crispEdges">
+  <!-- Pixel Frame -->
+  <rect x="0" y="3" width="44" height="38" fill="#ffcb5c"/>
+  <rect x="3" y="0" width="38" height="44" fill="#ffcb5c"/>
+  <rect x="3" y="3" width="38" height="38" fill="#060a1e"/>
+  <!-- Pixel Globe / Portfolio Icon -->
+  <rect x="16" y="10" width="12" height="2" fill="#ffcb5c"/>
+  <rect x="12" y="12" width="20" height="2" fill="#ffcb5c"/>
+  <rect x="10" y="14" width="24" height="16" fill="#0d173d"/>
+  <rect x="10" y="14" width="2" height="16" fill="#ffcb5c"/>
+  <rect x="32" y="14" width="2" height="16" fill="#ffcb5c"/>
+  <rect x="12" y="30" width="20" height="2" fill="#ffcb5c"/>
+  <rect x="16" y="32" width="12" height="2" fill="#ffcb5c"/>
+  <!-- Meridians & Equator -->
+  <rect x="12" y="21" width="20" height="2" fill="#6f93e6"/>
+  <rect x="21" y="12" width="2" height="20" fill="#6f93e6"/>
+  <rect x="16" y="14" width="2" height="16" fill="#6fe096"/>
+  <rect x="26" y="14" width="2" height="16" fill="#6fe096"/>
+</svg>

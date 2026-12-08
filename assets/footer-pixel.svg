@@ -1,36 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 64" width="850" height="64" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 84" width="850" height="84" shape-rendering="crispEdges">
   <defs>
     <style>
       .bold { font-family: 'Courier New', Courier, monospace; font-weight: 700; letter-spacing: 2px; }
+      .sub { font-family: 'Courier New', Courier, monospace; font-weight: 700; letter-spacing: 1px; }
       @keyframes blink {
         0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0.15; }
+        50%, 100% { opacity: 0.25; }
       }
       @keyframes bounce {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-3px); }
       }
-      .press { animation: blink 1.2s steps(1) infinite; }
+      .press { animation: blink 1.1s steps(1) infinite; }
       .coin { animation: bounce 0.9s steps(2) infinite; }
     </style>
   </defs>
-  <rect width="850" height="64" fill="#05081a"/>
-  <rect x="0" y="0" width="850" height="3" fill="#6f93e6"/>
-  <!-- Pixel Coin -->
-  <g class="coin" transform="translate(178, 22)">
-    <rect x="4" y="0" width="8" height="2" fill="#ffcb5c"/>
-    <rect x="2" y="2" width="12" height="12" fill="#ffcb5c"/>
-    <rect x="6" y="4" width="4" height="8" fill="#4a2a00"/>
-    <rect x="4" y="14" width="8" height="2" fill="#ffcb5c"/>
+
+  <!-- Stepped Pixel Arcade Cartridge / Console Bar -->
+  <rect x="96" y="10" width="658" height="64" fill="#ffcb5c"/>
+  <rect x="102" y="4" width="646" height="76" fill="#ffcb5c"/>
+  <rect x="102" y="10" width="646" height="64" fill="#060a1e"/>
+
+  <!-- Inner Pixel Accent Line -->
+  <rect x="108" y="16" width="634" height="2" fill="#23366e"/>
+  <rect x="108" y="66" width="634" height="2" fill="#23366e"/>
+
+  <!-- Pixel Coin (properly wrapped) -->
+  <g transform="translate(132, 34)">
+    <g class="coin">
+      <rect x="4" y="0" width="8" height="2" fill="#ffcb5c"/>
+      <rect x="2" y="2" width="12" height="12" fill="#ffcb5c"/>
+      <rect x="6" y="4" width="4" height="8" fill="#4a2a00"/>
+      <rect x="4" y="14" width="8" height="2" fill="#ffcb5c"/>
+    </g>
   </g>
-  <text x="206" y="36" fill="#ffcb5c" font-size="14" class="bold press">PRESS START TO CONNECT · ALEXQNDER-PORTFOLIO.VERCEL.APP</text>
-  <!-- Pixel Heart -->
-  <g class="coin" transform="translate(712, 24)">
-    <rect x="2" y="0" width="4" height="2" fill="#ff5c7c"/>
-    <rect x="8" y="0" width="4" height="2" fill="#ff5c7c"/>
-    <rect x="0" y="2" width="14" height="4" fill="#ff5c7c"/>
-    <rect x="2" y="6" width="10" height="4" fill="#ff5c7c"/>
-    <rect x="4" y="10" width="6" height="2" fill="#ff5c7c"/>
-    <rect x="6" y="12" width="2" height="2" fill="#ff5c7c"/>
+
+  <!-- Arcade Text -->
+  <text x="172" y="39" fill="#6fe096" font-size="14" class="bold press">&#9654; PRESS START TO CONNECT</text>
+  <text x="172" y="57" fill="#dbe6ff" font-size="12" class="sub">ALEXQNDER-PORTFOLIO.VERCEL.APP</text>
+
+  <!-- Right Side: 1UP + Pixel Heart (properly wrapped) -->
+  <text x="614" y="46" fill="#ffcb5c" font-size="13" class="bold">1UP</text>
+  <g transform="translate(662, 34)">
+    <g class="coin">
+      <rect x="2" y="0" width="4" height="2" fill="#ff5c7c"/>
+      <rect x="8" y="0" width="4" height="2" fill="#ff5c7c"/>
+      <rect x="0" y="2" width="14" height="4" fill="#ff5c7c"/>
+      <rect x="2" y="6" width="10" height="4" fill="#ff5c7c"/>
+      <rect x="4" y="10" width="6" height="2" fill="#ff5c7c"/>
+      <rect x="6" y="12" width="2" height="2" fill="#ff5c7c"/>
+    </g>
+  </g>
+  <g transform="translate(692, 34)">
+    <g class="coin">
+      <rect x="2" y="0" width="4" height="2" fill="#ff5c7c"/>
+      <rect x="8" y="0" width="4" height="2" fill="#ff5c7c"/>
+      <rect x="0" y="2" width="14" height="4" fill="#ff5c7c"/>
+      <rect x="2" y="6" width="10" height="4" fill="#ff5c7c"/>
+      <rect x="4" y="10" width="6" height="2" fill="#ff5c7c"/>
+      <rect x="6" y="12" width="2" height="2" fill="#ff5c7c"/>
+    </g>
   </g>
 </svg>

@@ -1,17 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 176" width="724" height="176" shape-rendering="crispEdges">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#05081a"/>
-      <stop offset="65%" stop-color="#0b1335"/>
-      <stop offset="100%" stop-color="#15214d"/>
-    </linearGradient>
     <style>
       .pixel-title { font-family: 'Courier New', Courier, monospace; font-weight: 900; letter-spacing: 2px; }
       .pixel-sub { font-family: 'Courier New', Courier, monospace; font-weight: 700; letter-spacing: 1px; }
-      @keyframes twinkle {
-        0%, 100% { opacity: 0.25; }
-        50% { opacity: 1; }
-      }
       @keyframes floatY {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-4px); }
@@ -20,132 +11,65 @@
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
-      @keyframes pulseWin {
-        0%, 100% { opacity: 0.9; }
-        50% { opacity: 0.3; }
-      }
-      .s1 { animation: twinkle 2.4s steps(2) infinite; }
-      .s2 { animation: twinkle 3.1s steps(2) 0.7s infinite; }
-      .s3 { animation: twinkle 1.9s steps(2) 1.2s infinite; }
       .mascot { animation: floatY 1.6s steps(2) infinite; }
       .cursor { animation: blink 1s steps(1) infinite; }
-      .w1 { animation: pulseWin 4s steps(2) infinite; }
-      .w2 { animation: pulseWin 5.5s steps(2) 1.5s infinite; }
     </style>
   </defs>
 
-  <!-- Night Sky Background -->
-  <rect width="850" height="240" fill="url(#sky)"/>
-
-  <!-- Pixel Stars -->
-  <g fill="#dbe6ff">
-    <rect class="s1" x="44" y="24" width="4" height="4"/>
-    <rect class="s2" x="118" y="48" width="4" height="4"/>
-    <rect class="s3" x="196" y="20" width="4" height="4"/>
-    <rect class="s1" x="280" y="36" width="4" height="4"/>
-    <rect class="s2" x="590" y="28" width="4" height="4"/>
-    <rect class="s3" x="670" y="18" width="4" height="4"/>
-    <rect class="s1" x="742" y="44" width="4" height="4"/>
-    <rect class="s2" x="804" y="26" width="4" height="4"/>
-  </g>
-  <g fill="#ffcb5c">
-    <rect class="s3" x="82" y="72" width="4" height="4"/>
-    <rect class="s1" x="712" y="68" width="4" height="4"/>
-    <rect class="s2" x="784" y="88" width="4" height="4"/>
-  </g>
-
-  <!-- Pixel Moon -->
-  <g transform="translate(768, 28)">
-    <rect x="8" y="0" width="16" height="4" fill="#ffcb5c"/>
-    <rect x="4" y="4" width="24" height="4" fill="#ffcb5c"/>
-    <rect x="0" y="8" width="32" height="16" fill="#ffcb5c"/>
-    <rect x="4" y="24" width="24" height="4" fill="#ffcb5c"/>
-    <rect x="8" y="28" width="16" height="4" fill="#ffcb5c"/>
-    <rect x="8" y="8" width="4" height="4" fill="#e0a43b"/>
-    <rect x="16" y="16" width="8" height="4" fill="#e0a43b"/>
-  </g>
-
-  <!-- Pixel City Skyline Silhouette -->
-  <g fill="#080e26">
-    <rect x="0" y="184" width="60" height="56"/>
-    <rect x="60" y="168" width="48" height="72"/>
-    <rect x="108" y="192" width="44" height="48"/>
-    <rect x="152" y="156" width="56" height="84"/>
-    <rect x="208" y="176" width="44" height="64"/>
-    <rect x="252" y="196" width="64" height="44"/>
-    <rect x="536" y="192" width="52" height="48"/>
-    <rect x="588" y="164" width="56" height="76"/>
-    <rect x="644" y="180" width="48" height="60"/>
-    <rect x="692" y="152" width="56" height="88"/>
-    <rect x="748" y="172" width="52" height="68"/>
-    <rect x="800" y="188" width="50" height="52"/>
-  </g>
-  <!-- City Lit Windows -->
-  <g>
-    <rect class="w1" x="72" y="180" width="6" height="6" fill="#ffcb5c"/>
-    <rect class="w2" x="88" y="180" width="6" height="6" fill="#6f93e6"/>
-    <rect class="w1" x="164" y="168" width="6" height="6" fill="#ffcb5c"/>
-    <rect class="w2" x="180" y="184" width="6" height="6" fill="#ffcb5c"/>
-    <rect class="w1" x="600" y="176" width="6" height="6" fill="#6f93e6"/>
-    <rect class="w2" x="616" y="192" width="6" height="6" fill="#ffcb5c"/>
-    <rect class="w1" x="704" y="164" width="6" height="6" fill="#ffcb5c"/>
-    <rect class="w2" x="720" y="180" width="6" height="6" fill="#6f93e6"/>
-    <rect class="w1" x="760" y="184" width="6" height="6" fill="#ffcb5c"/>
-  </g>
-
-  <!-- Pixel Terminal Hero Window -->
-  <!-- Stepped Pixel Border (#6f93e6) -->
-  <rect x="68" y="34" width="714" height="164" fill="#6f93e6"/>
-  <rect x="72" y="30" width="706" height="172" fill="#6f93e6"/>
-  <rect x="72" y="34" width="706" height="164" fill="#060a1e"/>
+  <!-- Stepped Pixel Border (#6f93e6) with transparent outer background -->
+  <rect x="0" y="6" width="724" height="164" fill="#6f93e6"/>
+  <rect x="6" y="0" width="712" height="176" fill="#6f93e6"/>
+  <rect x="6" y="6" width="712" height="164" fill="#060a1e"/>
 
   <!-- Window Title Bar -->
-  <rect x="72" y="34" width="706" height="26" fill="#6f93e6"/>
-  <rect x="84" y="43" width="8" height="8" fill="#050a22"/>
-  <rect x="96" y="43" width="8" height="8" fill="#050a22"/>
-  <rect x="108" y="43" width="8" height="8" fill="#050a22"/>
-  <text x="128" y="52" fill="#050a22" font-size="13" class="pixel-sub">alexqnder@portfolio:~</text>
-  <text x="676" y="52" fill="#050a22" font-size="12" class="pixel-sub">[LV.23]</text>
+  <rect x="6" y="6" width="712" height="26" fill="#6f93e6"/>
+  <rect x="18" y="15" width="8" height="8" fill="#050a22"/>
+  <rect x="30" y="15" width="8" height="8" fill="#050a22"/>
+  <rect x="42" y="15" width="8" height="8" fill="#050a22"/>
+  <text x="62" y="24" fill="#050a22" font-size="13" class="pixel-sub">alexqnder@portfolio:~</text>
+  <text x="640" y="24" fill="#050a22" font-size="12" class="pixel-sub">[LV.23]</text>
 
-  <!-- Cute 16-bit Pixel Mascot (Marciano) -->
-  <g class="mascot" transform="translate(96, 86)">
-    <!-- Antenna -->
-    <rect x="16" y="0" width="4" height="4" fill="#ffcb5c"/>
-    <rect x="16" y="4" width="4" height="4" fill="#6fe096"/>
-    <!-- Head -->
-    <rect x="8" y="8" width="20" height="4" fill="#6fe096"/>
-    <rect x="4" y="12" width="28" height="16" fill="#6fe096"/>
-    <!-- Eyes -->
-    <rect x="8" y="16" width="6" height="6" fill="#05081a"/>
-    <rect x="22" y="16" width="6" height="6" fill="#05081a"/>
-    <rect x="10" y="16" width="2" height="2" fill="#dbe6ff"/>
-    <rect x="24" y="16" width="2" height="2" fill="#dbe6ff"/>
-    <!-- Smile -->
-    <rect x="14" y="24" width="8" height="2" fill="#05081a"/>
-    <!-- Body -->
-    <rect x="8" y="28" width="20" height="12" fill="#6f93e6"/>
-    <rect x="0" y="30" width="8" height="4" fill="#6fe096"/>
-    <rect x="28" y="30" width="8" height="4" fill="#6fe096"/>
-    <!-- Feet -->
-    <rect x="8" y="40" width="6" height="4" fill="#ffcb5c"/>
-    <rect x="22" y="40" width="6" height="4" fill="#ffcb5c"/>
+  <!-- Cute 16-bit Pixel Mascot (wrapped so CSS transform doesn't override position) -->
+  <g transform="translate(26, 60)">
+    <g class="mascot">
+      <!-- Antenna -->
+      <rect x="16" y="0" width="4" height="4" fill="#ffcb5c"/>
+      <rect x="16" y="4" width="4" height="4" fill="#6fe096"/>
+      <!-- Head -->
+      <rect x="8" y="8" width="20" height="4" fill="#6fe096"/>
+      <rect x="4" y="12" width="28" height="16" fill="#6fe096"/>
+      <!-- Eyes -->
+      <rect x="8" y="16" width="6" height="6" fill="#05081a"/>
+      <rect x="22" y="16" width="6" height="6" fill="#05081a"/>
+      <rect x="10" y="16" width="2" height="2" fill="#dbe6ff"/>
+      <rect x="24" y="16" width="2" height="2" fill="#dbe6ff"/>
+      <!-- Smile -->
+      <rect x="14" y="24" width="8" height="2" fill="#05081a"/>
+      <!-- Body -->
+      <rect x="8" y="28" width="20" height="12" fill="#6f93e6"/>
+      <rect x="0" y="30" width="8" height="4" fill="#6fe096"/>
+      <rect x="28" y="30" width="8" height="4" fill="#6fe096"/>
+      <!-- Feet -->
+      <rect x="8" y="40" width="6" height="4" fill="#ffcb5c"/>
+      <rect x="22" y="40" width="6" height="4" fill="#ffcb5c"/>
+    </g>
   </g>
 
   <!-- Hero Title & Role -->
-  <text x="156" y="106" fill="#4a2a00" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
-  <text x="154" y="104" fill="#ffcb5c" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
+  <text x="86" y="78" fill="#4a2a00" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
+  <text x="84" y="76" fill="#ffcb5c" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
 
-  <text x="154" y="136" fill="#6fe096" font-size="14" class="pixel-sub">&gt; Full Stack Developer | Lic. Informatica Administrativa</text>
-  <rect class="cursor" x="626" y="124" width="9" height="15" fill="#6fe096"/>
+  <text x="84" y="108" fill="#6fe096" font-size="14" class="pixel-sub">&gt; Full Stack Developer | Lic. Informatica Administrativa</text>
+  <rect class="cursor" x="556" y="96" width="9" height="15" fill="#6fe096"/>
 
   <!-- Status Chips -->
-  <rect x="154" y="154" width="214" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
-  <rect x="164" y="162" width="8" height="8" fill="#6fe096"/>
-  <text x="178" y="170" fill="#dbe6ff" font-size="11" class="pixel-sub">ORICYP · CSUCA (LIVE)</text>
+  <rect x="84" y="126" width="214" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
+  <rect x="94" y="134" width="8" height="8" fill="#6fe096"/>
+  <text x="108" y="142" fill="#dbe6ff" font-size="11" class="pixel-sub">ORICYP · CSUCA (LIVE)</text>
 
-  <rect x="380" y="154" width="210" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
-  <text x="392" y="170" fill="#ffcb5c" font-size="11" class="pixel-sub">TEGUCIGALPA, HONDURAS</text>
+  <rect x="310" y="126" width="210" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
+  <text x="322" y="142" fill="#ffcb5c" font-size="11" class="pixel-sub">TEGUCIGALPA, HONDURAS</text>
 
-  <rect x="602" y="154" width="150" height="24" fill="#0d173d" stroke="#ffcb5c" stroke-width="2"/>
-  <text x="614" y="170" fill="#ffcb5c" font-size="11" class="pixel-sub">UNAH · 2021-2026</text>
+  <rect x="532" y="126" width="150" height="24" fill="#0d173d" stroke="#ffcb5c" stroke-width="2"/>
+  <text x="544" y="142" fill="#ffcb5c" font-size="11" class="pixel-sub">UNAH · 2021-2026</text>
 </svg>
