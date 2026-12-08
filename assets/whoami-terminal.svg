@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 220" width="850" height="220" shape-rendering="crispEdges">
+  <defs>
+    <style>
+      .mono { font-family: 'Courier New', Courier, monospace; }
+      .bold { font-family: 'Courier New', Courier, monospace; font-weight: 700; }
+      @keyframes fillEs {
+        0% { width: 0px; }
+        100% { width: 152px; }
+      }
+      @keyframes fillEn {
+        0% { width: 0px; }
+        100% { width: 54px; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .bar-es { animation: fillEs 1.4s steps(10) forwards; }
+      .bar-en { animation: fillEn 1.4s steps(5) forwards; }
+      .cur { animation: blink 1s steps(1) infinite; }
+    </style>
+  </defs>
+
+  <!-- Stepped Pixel Window -->
+  <rect x="4" y="8" width="842" height="204" fill="#6f93e6"/>
+  <rect x="8" y="4" width="834" height="212" fill="#6f93e6"/>
+  <rect x="8" y="8" width="834" height="204" fill="#060a1e"/>
+
+  <!-- Title Bar -->
+  <rect x="8" y="8" width="834" height="26" fill="#6f93e6"/>
+  <rect x="20" y="17" width="8" height="8" fill="#050a22"/>
+  <rect x="32" y="17" width="8" height="8" fill="#050a22"/>
+  <rect x="44" y="17" width="8" height="8" fill="#050a22"/>
+  <text x="64" y="26" fill="#050a22" font-size="13" class="bold">sobre_mi.txt</text>
+  <text x="748" y="26" fill="#050a22" font-size="12" class="bold">UTF-8 · ES</text>
+
+  <!-- Prompt & Bio -->
+  <text x="26" y="58" fill="#6fe096" font-size="14" class="bold">&gt; whoami</text>
+  <rect class="cur" x="98" y="46" width="8" height="13" fill="#6fe096"/>
+
+  <text x="26" y="82" fill="#dbe6ff" font-size="13" class="mono">Profesional en Informatica Administrativa (UNAH) y Full Stack Developer en</text>
+  <text x="26" y="100" fill="#dbe6ff" font-size="13" class="mono">ORICYP - CSUCA. Enfocado en sistemas escalables, flujos automatizados con</text>
+  <text x="26" y="118" fill="#dbe6ff" font-size="13" class="mono">agentes de IA (Claude Code, Codex, n8n) y experiencias web estilo 16-bit.</text>
+
+  <!-- 4 RPG Stat Cards -->
+  <!-- Card 1: EDAD -->
+  <rect x="26" y="138" width="184" height="58" fill="#0b1230" stroke="#6f93e6" stroke-width="2"/>
+  <text x="38" y="156" fill="#6f93e6" font-size="11" class="bold">EDAD</text>
+  <text x="38" y="182" fill="#ffcb5c" font-size="20" class="bold">23 ANOS</text>
+
+  <!-- Card 2: NACIONALIDAD -->
+  <rect x="226" y="138" width="194" height="58" fill="#0b1230" stroke="#6f93e6" stroke-width="2"/>
+  <text x="238" y="156" fill="#6f93e6" font-size="11" class="bold">NACIONALIDAD</text>
+  <text x="238" y="182" fill="#dbe6ff" font-size="18" class="bold">Hondureno</text>
+
+  <!-- Card 3: ESPANOL -->
+  <rect x="436" y="138" width="188" height="58" fill="#0b1230" stroke="#6f93e6" stroke-width="2"/>
+  <text x="448" y="156" fill="#6f93e6" font-size="11" class="bold">IDIOMA · NATIVO</text>
+  <text x="448" y="176" fill="#dbe6ff" font-size="14" class="bold">Espanol</text>
+  <rect x="448" y="182" width="152" height="6" fill="#172454"/>
+  <rect class="bar-es" x="448" y="182" width="152" height="6" fill="#6fe096"/>
+
+  <!-- Card 4: INGLES -->
+  <rect x="640" y="138" width="184" height="58" fill="#0b1230" stroke="#6f93e6" stroke-width="2"/>
+  <text x="652" y="156" fill="#6f93e6" font-size="11" class="bold">IDIOMA · A2</text>
+  <text x="652" y="176" fill="#dbe6ff" font-size="14" class="bold">Ingles</text>
+  <rect x="652" y="182" width="152" height="6" fill="#172454"/>
+  <rect class="bar-en" x="652" y="182" width="54" height="6" fill="#ffcb5c"/>
+</svg>
