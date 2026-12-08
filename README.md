@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://alexqnder-portfolio.vercel.app/">
-  <img src="./assets/hero-pixel.svg" alt="Jasson Alexander Suazo — Full Stack Developer" width="724" />
+  <img src="./assets/hero-pixel.svg" alt="Jasson Alexander Suazo — Full Stack Developer" width="674" />
 </a>
 
 <br /><br />

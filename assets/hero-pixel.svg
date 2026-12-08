@@ -1,75 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 724 176" width="724" height="176" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 674 176" width="674" height="176" shape-rendering="crispEdges">
   <defs>
     <style>
       .pixel-title { font-family: 'Courier New', Courier, monospace; font-weight: 900; letter-spacing: 2px; }
       .pixel-sub { font-family: 'Courier New', Courier, monospace; font-weight: 700; letter-spacing: 1px; }
-      @keyframes floatY {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-4px); }
-      }
       @keyframes blink {
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
-      .mascot { animation: floatY 1.6s steps(2) infinite; }
       .cursor { animation: blink 1s steps(1) infinite; }
     </style>
   </defs>
 
   <!-- Stepped Pixel Border (#6f93e6) with transparent outer background -->
-  <rect x="0" y="6" width="724" height="164" fill="#6f93e6"/>
-  <rect x="6" y="0" width="712" height="176" fill="#6f93e6"/>
-  <rect x="6" y="6" width="712" height="164" fill="#060a1e"/>
+  <rect x="0" y="6" width="674" height="164" fill="#6f93e6"/>
+  <rect x="6" y="0" width="662" height="176" fill="#6f93e6"/>
+  <rect x="6" y="6" width="662" height="164" fill="#060a1e"/>
 
   <!-- Window Title Bar -->
-  <rect x="6" y="6" width="712" height="26" fill="#6f93e6"/>
+  <rect x="6" y="6" width="662" height="26" fill="#6f93e6"/>
   <rect x="18" y="15" width="8" height="8" fill="#050a22"/>
   <rect x="30" y="15" width="8" height="8" fill="#050a22"/>
   <rect x="42" y="15" width="8" height="8" fill="#050a22"/>
   <text x="62" y="24" fill="#050a22" font-size="13" class="pixel-sub">alexqnder@portfolio:~</text>
-  <text x="640" y="24" fill="#050a22" font-size="12" class="pixel-sub">[LV.23]</text>
-
-  <!-- Cute 16-bit Pixel Mascot (wrapped so CSS transform doesn't override position) -->
-  <g transform="translate(26, 60)">
-    <g class="mascot">
-      <!-- Antenna -->
-      <rect x="16" y="0" width="4" height="4" fill="#ffcb5c"/>
-      <rect x="16" y="4" width="4" height="4" fill="#6fe096"/>
-      <!-- Head -->
-      <rect x="8" y="8" width="20" height="4" fill="#6fe096"/>
-      <rect x="4" y="12" width="28" height="16" fill="#6fe096"/>
-      <!-- Eyes -->
-      <rect x="8" y="16" width="6" height="6" fill="#05081a"/>
-      <rect x="22" y="16" width="6" height="6" fill="#05081a"/>
-      <rect x="10" y="16" width="2" height="2" fill="#dbe6ff"/>
-      <rect x="24" y="16" width="2" height="2" fill="#dbe6ff"/>
-      <!-- Smile -->
-      <rect x="14" y="24" width="8" height="2" fill="#05081a"/>
-      <!-- Body -->
-      <rect x="8" y="28" width="20" height="12" fill="#6f93e6"/>
-      <rect x="0" y="30" width="8" height="4" fill="#6fe096"/>
-      <rect x="28" y="30" width="8" height="4" fill="#6fe096"/>
-      <!-- Feet -->
-      <rect x="8" y="40" width="6" height="4" fill="#ffcb5c"/>
-      <rect x="22" y="40" width="6" height="4" fill="#ffcb5c"/>
-    </g>
-  </g>
+  <text x="590" y="24" fill="#050a22" font-size="12" class="pixel-sub">[LV.23]</text>
 
   <!-- Hero Title & Role -->
-  <text x="86" y="78" fill="#4a2a00" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
-  <text x="84" y="76" fill="#ffcb5c" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
+  <text x="40" y="78" fill="#4a2a00" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
+  <text x="38" y="76" fill="#ffcb5c" font-size="25" class="pixel-title">JASSON ALEXANDER SUAZO</text>
 
-  <text x="84" y="108" fill="#6fe096" font-size="14" class="pixel-sub">&gt; Full Stack Developer | Lic. Informatica Administrativa</text>
-  <rect class="cursor" x="556" y="96" width="9" height="15" fill="#6fe096"/>
+  <text x="38" y="108" fill="#6fe096" font-size="14" class="pixel-sub">&gt; Full Stack Developer | Lic. Informatica Administrativa</text>
+  <rect class="cursor" x="510" y="96" width="9" height="15" fill="#6fe096"/>
 
   <!-- Status Chips -->
-  <rect x="84" y="126" width="214" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
-  <rect x="94" y="134" width="8" height="8" fill="#6fe096"/>
-  <text x="108" y="142" fill="#dbe6ff" font-size="11" class="pixel-sub">ORICYP · CSUCA (LIVE)</text>
+  <rect x="38" y="126" width="214" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
+  <rect x="48" y="134" width="8" height="8" fill="#6fe096"/>
+  <text x="62" y="142" fill="#dbe6ff" font-size="11" class="pixel-sub">ORICYP · CSUCA (LIVE)</text>
 
-  <rect x="310" y="126" width="210" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
-  <text x="322" y="142" fill="#ffcb5c" font-size="11" class="pixel-sub">TEGUCIGALPA, HONDURAS</text>
+  <rect x="264" y="126" width="210" height="24" fill="#0d173d" stroke="#6f93e6" stroke-width="2"/>
+  <text x="276" y="142" fill="#ffcb5c" font-size="11" class="pixel-sub">TEGUCIGALPA, HONDURAS</text>
 
-  <rect x="532" y="126" width="150" height="24" fill="#0d173d" stroke="#ffcb5c" stroke-width="2"/>
-  <text x="544" y="142" fill="#ffcb5c" font-size="11" class="pixel-sub">UNAH · 2021-2026</text>
+  <rect x="486" y="126" width="150" height="24" fill="#0d173d" stroke="#ffcb5c" stroke-width="2"/>
+  <text x="498" y="142" fill="#ffcb5c" font-size="11" class="pixel-sub">UNAH · 2021-2026</text>
 </svg>
