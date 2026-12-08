@@ -46,17 +46,17 @@
   <!-- Card 1: EDAD -->
   <rect x="26" y="138" width="184" height="58" fill="#0b1230" stroke="#6f93e6" stroke-width="2"/>
   <text x="38" y="156" fill="#6f93e6" font-size="11" class="bold">EDAD</text>
-  <text x="38" y="182" fill="#ffcb5c" font-size="20" class="bold">23 ANOS</text>
+  <text x="38" y="182" fill="#ffcb5c" font-size="20" class="bold">23 AÑOS</text>
 
   <!-- Card 2: NACIONALIDAD -->
   <rect x="226" y="138" width="194" height="58" fill="#0b1230" stroke="#6f93e6" stroke-width="2"/>
   <text x="238" y="156" fill="#6f93e6" font-size="11" class="bold">NACIONALIDAD</text>
-  <text x="238" y="182" fill="#dbe6ff" font-size="18" class="bold">Hondureno</text>
+  <text x="238" y="182" fill="#dbe6ff" font-size="18" class="bold">Hondureño</text>
 
   <!-- Card 3: ESPANOL -->
   <rect x="436" y="138" width="188" height="58" fill="#0b1230" stroke="#6f93e6" stroke-width="2"/>
   <text x="448" y="156" fill="#6f93e6" font-size="11" class="bold">IDIOMA · NATIVO</text>
-  <text x="448" y="176" fill="#dbe6ff" font-size="14" class="bold">Espanol</text>
+  <text x="448" y="176" fill="#dbe6ff" font-size="14" class="bold">Español</text>
   <rect x="448" y="182" width="152" height="6" fill="#172454"/>
   <rect class="bar-es" x="448" y="182" width="152" height="6" fill="#6fe096"/>
 
