@@ -1,22 +1,10 @@
 <div align="center">
 
-<a href="https://alexqnder-portfolio.vercel.app/">
-  <img src="./assets/hero-pixel.svg" alt="Jasson Alexander Suazo — Full Stack Developer" width="674" />
-</a>
+<a href="https://alexqnder-portfolio.vercel.app/"><img src="./assets/hero-pixel.svg" alt="Jasson Alexander Suazo — Full Stack Developer" width="674" /></a>
 
 <br /><br />
 
-<a href="https://alexqnder-portfolio.vercel.app/" title="Portfolio">
-  <img src="./assets/icon-portfolio.svg" alt="Portfolio" width="44" height="44" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/alexander-suazo-dev" title="LinkedIn">
-  <img src="./assets/icon-linkedin.svg" alt="LinkedIn" width="44" height="44" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:aleexqnder7919@gmail.com" title="Email">
-  <img src="./assets/icon-email.svg" alt="Email" width="44" height="44" />
-</a>
+<a href="https://alexqnder-portfolio.vercel.app/" title="Portfolio"><img src="./assets/icon-portfolio.svg" alt="Portfolio" width="44" height="44" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/alexander-suazo-dev" title="LinkedIn"><img src="./assets/icon-linkedin.svg" alt="LinkedIn" width="44" height="44" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:aleexqnder7919@gmail.com" title="Email"><img src="./assets/icon-email.svg" alt="Email" width="44" height="44" /></a>
 
 <br /><br />
 
@@ -57,8 +45,6 @@ portfolio@2.0.0
 
 <br /><br />
 
-<a href="https://alexqnder-portfolio.vercel.app/">
-  <img src="./assets/footer-pixel.svg" alt="Press Start to Connect" width="100%" />
-</a>
+<a href="https://alexqnder-portfolio.vercel.app/"><img src="./assets/footer-pixel.svg" alt="Press Start to Connect" width="100%" /></a>
 
 </div>
