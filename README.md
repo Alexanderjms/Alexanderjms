@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://alexqnder-portfolio.vercel.app/"><img src="./assets/hero-pixel.svg" alt="Jasson Alexander Suazo — Full Stack Developer" width="674" /></a>
+<a href="https://alexqnder-portfolio.vercel.app/"><img src="./assets/hero-pixel.svg?v=2" alt="Jasson Alexander Suazo — Full Stack Developer" width="674" /></a>
 
 <br /><br />
 
@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="./assets/whoami-terminal.svg" alt="sobre_mi.txt — whoami" width="100%" />
+<img src="./assets/whoami-terminal.svg?v=2" alt="sobre_mi.txt — whoami" width="100%" />
 
 <br /><br />
 
